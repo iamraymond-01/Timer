@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/14e2571826.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <div class="parent-container">
+        <div class="container">
+
+            <div id="display">
+                <h1>00 : 00 : 00</h1>
+            </div>
+
+            <div class="input-box">
+                <input type="number" id="inputHour" min="0" max="59" placeholder="Input Hour(s)">
+                <input type="number" id="inputMin" min="0" max="59" placeholder="Input Minute(s)">
+                <input type="number" id="inputSec" min="0" max="59" placeholder="Input Second(s)">
+
+                <button onclick="submitCounts()">Submit</button>
+            </div>
+
+            <div class="button-box">
+                <button onclick="startCount()" id="startbtn">Start</button>
+                <button onclick="resetCount()">Reset</button>
+                <button onclick="pauseCount()">Pause</button>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
